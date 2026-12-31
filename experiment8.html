@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Navigation Menu</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            background-color: lightgray;
+        }
+
+        h1 {
+            text-align: center;
+            color: darkblue;
+        }
+
+        .navbar {
+            background-color: black;
+            padding: 15px;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            padding: 15px;
+            display: inline-block;
+        }
+
+        .navbar a:hover {
+            background-color: orange;
+        }
+
+        .content {
+            padding: 20px;
+            background-color: white;
+            margin: 20px;
+        }
+
+        .block {
+            display: block;
+            background-color: lightblue;
+            padding: 10px;
+        }
+
+        .inline {
+            display: inline;
+            color: red;
+        }
+
+        .inlineblock {
+            display: inline-block;
+            background-color: lightgreen;
+            padding: 10px;
+        }
+
+        .left {
+            float: left;
+            background-color: lightyellow;
+            padding: 15px;
+        }
+
+        .right {
+            float: right;
+            background-color: lightpink;
+            padding: 15px;
+        }
+
+        .clear {
+            clear: both;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>My Website</h1>
+
+    <div class="navbar">
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Services</a>
+        <a href="#">Contact</a>
+    </div>
+
+    <div class="content">
+
+        <h2>CSS Display Properties</h2>
+
+        <p class="block">This is a Block Element.</p>
+
+        <p>
+            This is an <span class="inline">Inline Element</span>
+            example.
+        </p>
+
+        <p>
+            <span class="inlineblock">Inline-Block Element</span>
+        </p>
+
+        <h2>Float and Clear Properties</h2>
+
+        <div class="left">Float Left</div>
+
+        <div class="right">Float Right</div>
+
+        <div class="clear"></div>
+
+        <p>Clear property moves content below floated elements.</p>
+
+    </div>
+
+</body>
+</html>

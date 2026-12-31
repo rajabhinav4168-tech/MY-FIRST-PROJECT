@@ -1,0 +1,120 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Responsive Product Grid</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: lightgray;
+            margin: 0;
+        }
+
+        h1 {
+            text-align: center;
+            color: darkblue;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .product {
+            background-color: white;
+            padding: 20px;
+            text-align: center;
+            border-radius: 10px;
+            box-shadow: 0 0 5px gray;
+        }
+
+        .product img {
+            width: 150px;
+            height: 120px;
+        }
+
+        button {
+            background-color: blue;
+            color: white;
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+        }
+
+        /* Tablet View */
+        @media (max-width: 768px) {
+            .container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        /* Mobile View */
+        @media (max-width: 480px) {
+            .container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Our Products</h1>
+
+    <div class="container">
+
+        <div class="product">
+            <img src="https://m.media-amazon.com/images/I/614r3egEEgL._AC_.jpg"
+            alt="Laptop">
+            <h3>Laptop</h3>
+            <p>Price: Rs. 50000</p>
+            <button>Buy Now</button>
+        </div>
+
+        <div class="product">
+            <img src="https://img.freepik.com/premium-psd/isolated-image-smart-phone_976269-975.jpg"
+            alt="Mobile">
+            <h3>Mobile Phone</h3>
+            <p>Price: Rs. 20000</p>
+            <button>Buy Now</button>
+        </div>
+
+        <div class="product">
+            <img src="https://images.pexels.com/photos/3945667/pexels-photo-3945667.jpeg?cs=srgb&dl=pexels-cottonbro-3945667.jpg&fm=jpg"
+            alt="Headphones">
+            <h3>Headphones</h3>
+            <p>Price: Rs. 2000</p>
+            <button>Buy Now</button>
+        </div>
+
+        <div class="product">
+            <img src="https://tse4.mm.bing.net/th/id/OIP.YOWLIwSAPdrTlefo7Rp7cAHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+            alt="Smart Watch">
+            <h3>Smart Watch</h3>
+            <p>Price: Rs. 3000</p>
+            <button>Buy Now</button>
+        </div>
+
+        <div class="product">
+            <img src="https://media.istockphoto.com/photos/camera-with-mounted-50mm-f14-lens-on-white-background-picture-id174455805?k=20&m=174455805&s=612x612&w=0&h=rCwTiENnIIZaZPNq2UrAhiRnCWmRd57q53EWbOO4mgQ="
+            alt="Camera">
+            <h3>Camera</h3>
+            <p>Price: Rs. 25000</p>
+            <button>Buy Now</button>
+        </div>
+
+        <div class="product">
+            <img src="https://www.chicaandjo.com/wp-content/uploads/2014/04/diy_colorful_computer_keyboard_02.jpg"
+            alt="Keyboard">
+            <h3>Keyboard</h3>
+            <p>Price: Rs. 1500</p>
+            <button>Buy Now</button>
+        </div>
+
+    </div>
+
+</body>
+</html>

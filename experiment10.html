@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>E-commerce Navbar</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background-color: lightgray;
+        }
+
+        .navbar {
+            background-color: black;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 30px;
+        }
+
+        .logo {
+            color: orange;
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            padding: 10px 15px;
+        }
+
+        .navbar a:hover {
+            background-color: orange;
+            border-radius: 5px;
+        }
+
+        .search input {
+            padding: 8px;
+            border-radius: 5px;
+            border: none;
+        }
+
+        .search button {
+            padding: 8px;
+            background-color: orange;
+            border: none;
+            border-radius: 5px;
+        }
+
+        .content {
+            text-align: center;
+            padding: 50px;
+        }
+
+        /* Tablet View */
+        @media (max-width: 768px) {
+            .navbar {
+                flex-direction: column;
+                gap: 15px;
+            }
+        }
+
+        /* Mobile View */
+        @media (max-width: 480px) {
+            .navbar a {
+                display: block;
+                text-align: center;
+            }
+
+            .search input {
+                width: 130px;
+            }
+
+            .content {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="navbar">
+
+        <div class="logo">ShopEasy</div>
+
+        <div class="links">
+            <a href="#">Home</a>
+            <a href="#">Products</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+            <a href="#">Cart</a>
+        </div>
+
+        <div class="search">
+            <input type="text" placeholder="Search products">
+            <button>Search</button>
+        </div>
+
+    </div>
+
+    <div class="content">
+        <h1>Welcome to ShopEasy</h1>
+        <p>Find the best products at affordable prices.</p>
+        <h2>Happy Shopping!</h2>
+    </div>
+
+</body>
+</html>
