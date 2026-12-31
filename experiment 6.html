@@ -1,0 +1,125 @@
+
+<!DOCTYPE html> 
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Product Page - Simple</title>
+    <style>
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f6fa;
+            margin: 0;
+            padding: 0;
+        }
+
+        .site-header {
+            background-color: #222;
+            color:white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            padding: 25px;
+        }
+
+        .product-card {
+            background-color: white;
+            width: 90%;
+            max-width: 520px;
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+        }
+
+        .product-image {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+
+        .product-title {
+            font-size: 23px;
+            margin-bottom: 8px;
+        }
+
+        .description {
+            color: gray;
+            font-size: 16px;
+        }
+
+        .price {
+            color: seagreen;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .old-price {
+            color: gray;
+            text-decoration: line-through;
+            margin-left: 10px;
+            font-weight: normal;
+        }
+
+        button {
+            background-color: #0875d1;
+            color: white;
+            width: 100%;
+            padding: 15px;
+            border: none;
+            border-radius: 5px;
+            font-size: 17px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: darkblue;
+        }
+
+    </style>
+    <!-- CSS CODE ENDS HERE -->
+
+</head>
+
+<body>
+
+    <!-- HTML CODE STARTS HERE -->
+
+    <header class="site-header">
+        <h1>ShopEasy</h1>
+    </header>
+
+    <main class="container">
+
+        <section class="product-card">
+
+            <img class="product-image"
+src="https://tse4.mm.bing.net/th/id/OIP.bD3dT2CazF4__z4TJVz8FQHaHR?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+ alt="Classic Cotton T-Shirt">
+
+            <h2 class="product-title">
+                Classic Cotton T-Shirt
+            </h2>
+
+            <p class="description">
+                Soft, breathable cotton. Regular fit.
+                Available in multiple colors.
+            </p>
+
+            <p class="price">
+                ₹799
+                <span class="old-price">₹1,199</span>
+            </p>
+
+            <button>Add to Cart</button>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
