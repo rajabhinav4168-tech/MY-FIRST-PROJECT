@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student ID Card</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      background-color: #eef2f5;
+    }
+
+    .id-card {
+      width: 320px;
+      background-color: #ffffff;
+      border-radius: 12px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+      overflow: hidden;
+      text-align: center;
+      border: 1px solid #d9e2ec;
+    }
+
+    .header {
+      background-color: #1e3a8a;
+      color: #ffffff;
+      padding: 16px 12px;
+    }
+
+    .header h2 {
+      font-size: 18px;
+      letter-spacing: 1px;
+    }
+
+    .header p {
+      font-size: 12px;
+      margin-top: 4px;
+      opacity: 0.9;
+    }
+
+    .photo {
+      margin: -0px auto 12px;
+      padding-top: 18px;
+    }
+
+    .photo img {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid #1e3a8a;
+    }
+
+    .details {
+      padding: 0 20px 20px;
+    }
+
+    .details h3 {
+      font-size: 20px;
+      color: #102a43;
+      margin-bottom: 4px;
+    }
+
+    .role {
+      font-size: 13px;
+      color: #486581;
+      margin-bottom: 14px;
+      font-weight: bold;
+    }
+
+    .info {
+      text-align: left;
+      font-size: 13px;
+      color: #334e68;
+      line-height: 1.8;
+      border-top: 1px solid #e2e8f0;
+      padding-top: 12px;
+    }
+
+    .info strong {
+      color: #102a43;
+    }
+
+    .footer {
+      background-color: #f0f4f8;
+      padding: 10px;
+      font-size: 11px;
+      color: #627d98;
+      border-top: 1px solid #d9e2ec;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="id-card">
+    <div class="header">
+      <h2>ABES ENGINEERING COLLGE</h2>
+      <p>STUDENT IDENTITY CARD</p>
+    </div>
+
+    <div class="photo">
+      <!-- Replace photo.jpg with your actual image file -->
+      <img src="https://tse2.mm.bing.net/th/id/OIP.mRV9dcsGFHti5TAVeahrYAHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Student Photo">
+    </div>
+
+    <div class="details">
+      <h3>ABHINAV RAJ SINGH</h3>
+      <p class="role">B.Tech — ELCE (1st Year)</p>
+
+      <div class="info">
+        <p><strong>ID No:</strong> 2026B02310155</p>
+        <p><strong>DOB:</strong> 15/04/2007</p>
+        <p><strong>Blood Group:</strong> O+</p>
+        <p><strong>Phone:</strong> +91 98765 43210</p>
+      </div>
+    </div>
+
+    <div class="footer">
+      Valid Till: June 2030 | Authorized Signature
+    </div>
+  </div>
+
+</body>
+</html>
